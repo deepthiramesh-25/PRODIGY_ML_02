@@ -7,7 +7,7 @@ The goal is to group customers into different segments based on similar characte
 
 ##  Dataset
 - The dataset contains customer-related features used for segmentation.
-- Dataset Source: (Mention source if available)
+- Dataset Source: Kaggle
 - The data is used only for analysis and clustering purposes.
 
 
